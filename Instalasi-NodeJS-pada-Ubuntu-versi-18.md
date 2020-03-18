@@ -14,4 +14,5 @@ Installed memory(RAM) : 4,00 GB(3,77 GB usable). System type : 64-bit Operating 
   Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
 
 4. cantumkan hasil instalasi berupa screenshoot versi NodeJs dan NPM yang berhasil dipasang.
+(https://user-images.githubusercontent.com/62323789/76940241-77f14700-692c-11ea-8c23-32689c3ba0d7.jpg)
 
